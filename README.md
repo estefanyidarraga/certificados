@@ -1,7 +1,7 @@
 # Certificados para ADSO CodeFest 2026
 ## Descripción del proyecto 
 
-Este proyecto ayuda a  generar de manera rápida certificados personalizados para los participantes del evento ADSO CodeFest 2026, además de facilitar su descarga.
+Este proyecto ayuda a  generar de manera rápida certificados personalizados para los participantes del evento ADSO CodeFest 2026, además de facilitar su descarga, ademas los certificados cambian de color según el puesto obtenido o el rol de la persona, utilizando colores diferentes para los tres primeros lugares, mentores y jurados.
 
 ## Objetivo
 
@@ -31,8 +31,8 @@ Los certificados quedan en la carpeta `certificados`. Para imprimir uno o guarda
 
 | Archivo | Descripción | 
 |---|---|
-| `participantes.csv` | Contiene los nombres, roles, equipos y su respectivo proyecto.| 
-| `plantilla.html` | El diseño del certificado. Las palabras entre `{{ }}` se reemplazan por los datos de cada persona | 
+| `participantes.csv` | Contiene los nombres, roles, equipos, respectivo proyecto y el puesto que ocupo el participante.| 
+| `plantilla.html` | El diseño del certificado. Las palabras entre `{{ }}` se reemplazan por los datos de cada persona. | 
 | `generar_certificados.py` | Contiene el código encargado de generar los certificados.| 
 
 ## Lo que vas a aprender con este script
@@ -53,7 +53,7 @@ Los certificados quedan en la carpeta `certificados`. Para imprimir uno o guarda
 1. **Configuración** (arriba): de dónde se leen los datos y la plantilla, y dónde se guardan los certificados.
 2. **`fecha_bonita()`**: escribe la fecha de hoy en español.
 3. **`nombre_de_archivo()`**: convierte el nombre de la persona en un nombre de archivo.
-4. **`llenar_plantilla()`**: reemplaza cada `{{campo}}` por el dato de la persona.
+4. **`llenar_plantilla()`**: reemplaza cada `{{campo}}` por el dato de la persona, asi como el color que le corresponde.
 5. **`generar()`**: lee el CSV, crea un certificado por persona y la página índice, y mide cuánto se demoró.
 6. **`if __name__ == "__main__":`**: lo que se ejecuta cuando corres `python generar_certificados.py`.
 
