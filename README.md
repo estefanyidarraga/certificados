@@ -1,8 +1,7 @@
-# Certificados para un Evento
-
+# Certificados para ADSO CodeFest 2026
 ## Descripción del proyecto 
 
-Este proyecto permite generar de manera rápida certificados personalizados para los participantes de un evento, además de facilitar su descarga.
+Este proyecto ayuda a  generar de manera rápida certificados personalizados para los participantes del evento ADSO CodeFest 2026, además de facilitar su descarga.
 
 ## Objetivo
 
@@ -32,7 +31,7 @@ Los certificados quedan en la carpeta `certificados`. Para imprimir uno o guarda
 
 | Archivo | Descripción | 
 |---|---|
-| `participantes.csv` | Contiene los nombres, roles, equipos y proyectos de los participantes.| 
+| `participantes.csv` | Contiene los nombres, roles, equipos y su respectivo proyecto.| 
 | `plantilla.html` | El diseño del certificado. Las palabras entre `{{ }}` se reemplazan por los datos de cada persona | 
 | `generar_certificados.py` | Contiene el código encargado de generar los certificados.| 
 
