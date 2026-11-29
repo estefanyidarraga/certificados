@@ -31,7 +31,7 @@ Los certificados quedan en la carpeta `certificados`. Para imprimir uno o guarda
 
 | Archivo | Descripción | 
 |---|---|
-| `participantes.csv` | Contiene los nombres, roles, equipos y proyectos de los participantes.| 
+| `participantes.csv` | Contiene los nombres, roles, equipos y su respectivo proyecto.| 
 | `plantilla.html` | El diseño del certificado. Las palabras entre `{{ }}` se reemplazan por los datos de cada persona | 
 | `generar_certificados.py` | Contiene el código encargado de generar los certificados.| 
 
