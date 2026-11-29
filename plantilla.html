@@ -16,29 +16,29 @@
   .hoja { width: 1000px; height: 700px; margin: 30px auto; background: #ffffff;
           border: 14px solid {{color}}; box-sizing: border-box; padding: 60px 80px;
           text-align: center; position: relative; }
-  .evento { font-family: Arial, sans-serif; letter-spacing: 6px; color: #6b65b5;
-            font-size: 18px; text-transform: uppercase; }
-  h1 { font-size: 64px; color: #1e1b45; margin: 20px 0 10px; }
+  .evento { font-family: Georgia, serif; letter-spacing: 5px; color: #6b65b5;
+            font-size: 40px; margin: 30px 0 30px; text-transform: uppercase; }
+  h1 { font-size: 50px; font-family: Verdana, sans-serif; text-align: center; color: #1e1b45; margin: 50px 0 50px; }
   .otorga { font-size: 20px; color: #555; }
-  .nombre { font-size: 50px; color: #c0392b; margin: 26px 0; font-style: italic; }
-  .puesto { font-size: 26px; color: {{color}}; font-weight: bold; margin: 10px 0 20px; }
+.nombre { font-size: 50px; color: #506d86; margin: 26px 0; font-style: italic; }
+.puesto { font-size: 26px; color: {{color}}; font-weight: bold; margin: 10px 0 20px; }
   .detalle { font-size: 22px; color: #333; line-height: 1.6; }
-  .firma { position: absolute; bottom: 60px; left: 0; right: 0; font-family: Arial, sans-serif;
-           color: #555; font-size: 16px; }
+  .firma { position: absolute; bottom: 60px; left: 0; right: 0; font-family: Georgia, serif;
+           color: #000000; font-size: 16px; }
 </style>
 </head>
 <body>
   <div class="hoja">
-    <div class="evento">ADSO CodeFest: 2026</div>
-    <h1>Certificado</h1>
-    <div class="otorga">Se otorga a</div>
+    <h1>Certificado de Participación</h1>
+    <div class="evento">ADSO CodeFest 2026</div>
+    <div class="otorga">Certifica y otorga un reconocimiento a</div>
     <div class="nombre">{{nombre}}</div>
     <div class="puesto">{{puesto}}</div>
     <div class="detalle">
       por su participación como <b>{{rol}}</b> en el equipo <b>{{equipo}}</b><br>
       con el proyecto <i>«{{proyecto}}»</i>.
     </div>
-    <div class="firma">Itagüí, {{fecha}} · Comité organizador</div>
+    <div class="firma">Itagüí - Colombia, {{fecha}} · Comité organizador</div>
   </div>
 </body>
 </html>
