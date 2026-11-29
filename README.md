@@ -58,7 +58,7 @@ Los certificados quedan en la carpeta `certificados`. Para imprimir uno o guarda
 6. **`if __name__ == "__main__":`**: lo que se ejecuta cuando corres `python generar_certificados.py`.
 
 ## Captura de los certificados
-![certificado](certificado.png)
+![certificado](certificado1.png)
 
 ## Integrantes del equipo
 * Estefany Idárraga Pérez
