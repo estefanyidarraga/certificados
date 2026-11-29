@@ -1,3 +1,4 @@
+
 """
 CERTIFICADOS EN UN SEGUNDO
 ==========================
@@ -42,6 +43,23 @@ def nombre_de_archivo(nombre):
     return nombre.replace(" ", "_") + ".html"
 
 
+def color_por_persona(persona):
+    """Devuelve un color según el puesto o el rol de la persona."""
+    puesto = persona.get("puesto", "").strip().lower()
+    rol = persona.get("rol", "").strip().lower()
+
+    if puesto == "primer lugar":
+        return "#D4AF37"  # Oro
+    elif puesto == "segundo lugar":
+        return "#C0C0C0"  # Plata
+    elif puesto == "tercer lugar":
+        return "#CD7F32"  # Bronce
+    elif rol in ["mentor", "mentora", "jurado"]:
+        return "#6B65B5"  # Morado para mentores y jurados
+    else:
+        return "#1E1B45"  # Color normal para participantes
+
+
 def llenar_plantilla(plantilla, persona):
     """Reemplaza cada {{campo}} de la plantilla por el dato de la persona."""
     texto = plantilla
@@ -63,6 +81,8 @@ def generar():
     # 2. Crear un certificado por persona
     enlaces = []
     for persona in participantes:
+        persona["color"] = color_por_persona(persona)
+
         archivo = CARPETA_SALIDA / nombre_de_archivo(persona["nombre"])
         archivo.write_text(llenar_plantilla(plantilla, persona), encoding="utf-8")
         enlaces.append(f'<li><a href="{archivo.name}">{persona["nombre"]}</a> · {persona["rol"]}</li>')

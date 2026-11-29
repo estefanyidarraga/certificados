@@ -1,16 +1,18 @@
-nombre,rol,equipo,proyecto
-Daniel Alejandro Gómez,Programador,Equipo 1,Aplicación de gestión de tareas
-Camila Torres Restrepo,Líder de equipo,Equipo 1,Aplicación de gestión de tareas
-Mateo Fernández Ruiz,Desarrollador frontend,Equipo 1,Aplicación de gestión de tareas
-Santiago Herrera López,Desarrollador backend,Equipo 1,Aplicación de gestión de tareas
-Valeria Castro Molina,Diseñadora UX/UI,Equipo 1,Aplicación de gestión de tareas
-Nicolás Ramírez Vélez,Programador,Equipo 2,Plataforma de aprendizaje virtual
-Isabella Cárdenas Gil,Líder de equipo,Equipo 2,Plataforma de aprendizaje virtual
-Samuel Ortiz Mejía,Desarrollador backend,Equipo 2,Plataforma de aprendizaje virtual
-Mariana Suárez Rojas,Desarrolladora frontend,Equipo 2,Plataforma de aprendizaje virtual
-Juan Pablo Montoya,Analista de pruebas,Equipo 2,Plataforma de aprendizaje virtual
-Lucía Restrepo Arango,Programadora,Equipo 3,Aplicación de reciclaje inteligente
-David Valencia Pérez,Líder de equipo,Equipo 3,Aplicación de reciclaje inteligente
-Sofía Martínez Ospina,Diseñadora UX/UI,Equipo 3,Aplicación de reciclaje inteligente
-Emilio Vargas Cano,Desarrollador frontend,Equipo 3,Aplicación de reciclaje inteligente
-Gabriela Mejía Torres,Analista de pruebas,Equipo 3,Aplicación de reciclaje inteligente
+nombre,rol,equipo,proyecto,puesto
+Daniel Alejandro Gómez,Programador,Equipo 1,Aplicación de gestión de tareas,Primer lugar
+Camila Torres Restrepo,Líder de equipo,Equipo 1,Aplicación de gestión de tareas,Primer lugar
+Mateo Fernández Ruiz,Desarrollador frontend,Equipo 1,Aplicación de gestión de tareas,Primer lugar
+Santiago Herrera López,Desarrollador backend,Equipo 1,Aplicación de gestión de tareas,Primer lugar
+Valeria Castro Molina,Diseñadora UX/UI,Equipo 1,Aplicación de gestión de tareas,Primer lugar
+Nicolás Ramírez Vélez,Programador,Equipo 2,Plataforma de aprendizaje virtual,Segundo lugar
+Isabella Cárdenas Gil,Líder de equipo,Equipo 2,Plataforma de aprendizaje virtual,Segundo lugar
+Samuel Ortiz Mejía,Desarrollador backend,Equipo 2,Plataforma de aprendizaje virtual,Segundo lugar
+Mariana Suárez Rojas,Desarrolladora frontend,Equipo 2,Plataforma de aprendizaje virtual,Segundo lugar
+Juan Pablo Montoya,Analista de pruebas,Equipo 2,Plataforma de aprendizaje virtual,Segundo lugar
+Lucía Restrepo Arango,Programadora,Equipo 3,Aplicación de reciclaje inteligente,Tercer lugar
+David Valencia Pérez,Líder de equipo,Equipo 3,Aplicación de reciclaje inteligente,Tercer lugar
+Sofía Martínez Ospina,Diseñadora UX/UI,Equipo 3,Aplicación de reciclaje inteligente,Tercer lugar
+Emilio Vargas Cano,Desarrollador frontend,Equipo 3,Aplicación de reciclaje inteligente,Tercer lugar
+Gabriela Mejía Torres,Analista de pruebas,Equipo 3,Aplicación de reciclaje inteligente,Tercer lugar
+Laura Viviana Morales,Mentora,Organización,Acompañamiento técnico,
+Carlos Eduardo Restrepo,Jurado,Organización,Evaluación de proyectos,
